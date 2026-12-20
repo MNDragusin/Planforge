@@ -3,11 +3,10 @@ using System.Net.Http.Json;
 using FluentAssertions;
 using Planforge.Application.DTOs;
 using Xunit.Abstractions;
-using Xunit.Extensions.Ordering;
 
 namespace Planforge.Tests;
 
-[TestCaseOrderer("Xunit.Extensions.Ordering.TestCaseOrderer", "Xunit.Extensions.Ordering")]
+[TestCaseOrderer("Planforge.Tests.AuthTestCaseOrderer", "Planforge.Tests")]
 public class AuthTests : IClassFixture<PlanForgeWebAppFactory>
 {
     private readonly HttpClient _client;
