@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Planforge.Application/Planforge.Application.csproj" />
+  <Project Path="Planforge.Blazor/Planforge.Blazor.Client/Planforge.Blazor.Client.csproj" Id="2f123b3d-71bb-497f-ae3f-9f128e65cbe6" />
+  <Project Path="Planforge.Blazor/Planforge.Blazor/Planforge.Blazor.csproj" Id="3f0024e9-fd18-4dfc-9e09-7b3bbcd27a74" />
+  <Project Path="Planforge.Domain/Planforge.Domain.csproj" />
+  <Project Path="Planforge.Infrastructure/Planforge.Infrastructure.csproj" />
+  <Project Path="Planforge.Tests/Planforge.Tests.csproj" />
+</Solution>
